@@ -75,7 +75,14 @@ export const SKILLS: Record<string, string[]> = {
     "WordPress Studio",
     "Agile/Scrum",
     "SDLC",
-    "Vercel"
+    "Vercel",
+    "Figma",
+    "VS Code",
+    "Slack",
+    "Trello",
+    "Jira",
+    "ClickUp",
+    "Notion"
   ],
   "AI Tools": [
     "ChatGPT",
