@@ -42,7 +42,7 @@ export const PROJECTS: Project[] = [
       "Bulk generate alt text for all images, replacing existing alt text",
       "Bulk generate alt text only for images that are missing it"
     ],
-    tags: ["PHP", "Copilot", "WordPress", "React"],
+    tags: ["PHP", "Copilot", "WordPress", "React", "WP Connectors"],
     github: "https://github.com/jethrolanda/ai-alt-text-images"
   },
   {
