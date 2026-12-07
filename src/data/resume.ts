@@ -48,7 +48,7 @@ export const EXPERIENCE = [
 ];
 
 export const SKILLS: Record<string, string[]> = {
-  "Primary Skills": [
+  Skills: [
     "PHP",
     "React JS",
     "Next.js",
@@ -59,7 +59,12 @@ export const SKILLS: Record<string, string[]> = {
     "Plugins",
     "Themes",
     "jQuery",
-    "AJAX"
+    "AJAX",
+    "Astro",
+    "Laravel",
+    "React Native (Expo/Typescript)",
+    "Headless WP",
+    "WP GraphQL"
   ],
   "Tools & Workflow": [
     "Git",
@@ -68,7 +73,8 @@ export const SKILLS: Record<string, string[]> = {
     "NPM",
     "WordPress Studio",
     "Agile/Scrum",
-    "SDLC"
+    "SDLC",
+    "Vercel"
   ],
   "AI Tools": [
     "ChatGPT",
@@ -81,14 +87,6 @@ export const SKILLS: Record<string, string[]> = {
     "Novamira",
     "Ollama",
     "LM Studio"
-  ],
-  "Secondary Skills": [
-    "Astro",
-    "Vercel",
-    "Laravel",
-    "React Native (Expo/Typescript)",
-    "Headless WP",
-    "WP GraphQL"
   ]
 };
 
