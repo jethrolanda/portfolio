@@ -32,6 +32,20 @@ export const FEATURED = {
 
 export const PROJECTS: Project[] = [
   {
+    slug: "ai-alt-text-images",
+    name: "AI Alt Text Images",
+    summary:
+      "A WordPress plugin that uses AI to automatically generate alt text for images.",
+    details: [
+      "Adds a settings page under Tools > AI Alt Text Images.",
+      "Generate alt text for a single image",
+      "Bulk generate alt text for all images, replacing existing alt text",
+      "Bulk generate alt text only for images that are missing it"
+    ],
+    tags: ["PHP", "Copilot", "WordPress", "React"],
+    github: "https://github.com/jethrolanda/ai-alt-text-images"
+  },
+  {
     slug: "fuel-savings-calculator",
     name: "Fuel Savings Calculator",
     summary:
