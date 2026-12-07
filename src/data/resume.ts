@@ -6,11 +6,12 @@ export const EXPERIENCE = [
     company: "Freelance (Remote)",
     period: "Oct 2025 — Present",
     bullets: [
-      "Built custom WordPress plugins for client-specific business requirements.",
-      "Implemented REST API integrations with third-party services.",
-      "Improved WCAG accessibility and Core Web Vitals scores across client sites.",
-      "Use Claude Code and MCP (Figma, WordPress, Block, Novamira) in real WordPress projects for agentic code generation and design-to-code.",
-      "Designed a hybrid AI workflow of free local LLMs and premium cloud models, cutting AI costs without hurting output quality."
+      "Built custom WordPress plugins for client business needs",
+      "Added REST API integrations with third-party services",
+      "Improved WCAG accessibility and Core Web Vitals scores on client sites",
+      "Learning AI-assisted development and modern WordPress workflows",
+      "Use Claude Code, Copilot, and Cursor in my daily development workflow",
+      "Experimenting with MCP workflows to speed up design-to-WordPress development for Elementor and block themes "
     ]
   },
   {
