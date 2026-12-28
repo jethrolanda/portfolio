@@ -70,6 +70,14 @@ export const ChevronDownIcon = (p: IconProps) => (
   </Icon>
 );
 
+export const CertificateIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <circle cx="12" cy="8" r="5" />
+    <path d="m8.5 12-1.5 8 5-3 5 3-1.5-8" />
+    <path d="m10 8 1.3 1.3L14 6.6" />
+  </Icon>
+);
+
 // Brand marks use fill, not stroke.
 export const GitHubIcon = (p: IconProps) => (
   <Icon fill="currentColor" stroke="none" {...p}>

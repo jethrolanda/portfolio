@@ -5,6 +5,7 @@ import { ThemeToggle } from "./ui/ThemeToggle";
 const LINKS = [
   { id: "projects", label: "Projects" },
   { id: "resume", label: "Resume" },
+  { id: "certificates", label: "Certificates" },
   { id: "contact", label: "Contact" }
 ];
 
@@ -56,8 +57,8 @@ export function Navbar() {
           </span>
         </a>
 
-        <div className="flex items-center gap-3 sm:gap-6">
-          <ul className="flex items-center gap-3 text-sm sm:gap-6">
+        <div className="flex items-center gap-2 sm:gap-6">
+          <ul className="flex items-center gap-2 text-xs sm:gap-6 sm:text-sm">
             {LINKS.map((link) => {
               const isActive = active === link.id;
               return (
